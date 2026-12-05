@@ -1,5 +1,10 @@
 # Telegram AI Bot Lite
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Node.js >=18](https://img.shields.io/badge/node-%3E%3D18-339933?logo=node.js&logoColor=white)](package.json)
+[![Dependencies: 0](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
+[![Runs on Netlify Functions](https://img.shields.io/badge/runs%20on-Netlify%20Functions-00C7B7?logo=netlify&logoColor=white)](https://docs.netlify.com/functions/overview/)
+
 A free, minimal AI chatbot for Telegram that runs on **Netlify Functions** — no server, no database, no dependencies.
 
 - 💬 **Text chat** powered by **Google Gemini** (free tier)
@@ -8,7 +13,9 @@ A free, minimal AI chatbot for Telegram that runs on **Netlify Functions** — n
 - 🔒 Webhook protected by Telegram's secret token
 - 📦 One file (`netlify/functions/bot/index.mjs`), zero npm packages
 
-**Live demo:** [@nimaaaai_bot](https://t.me/nimaaaai_bot) — that demo runs the Pro version, so it can do more than this Lite code does.
+**Live demo:** [@nimaaaai_bot](https://t.me/nimaaaai_bot)
+
+> **Note:** the demo bot runs the **Pro** version. Text chat with Gemini → Groq fallback is what this Lite code does; the demo's extras (memory, images, photos, voice, model switcher) are not in this repo. See [Lite vs Pro](#want-more).
 
 ---
 
@@ -110,6 +117,10 @@ The Lite bot is **stateless**: each message is answered on its own, with no memo
 - 🌐 English & Persian interface
 
 👉 **Get it at https://nimaco.biz.id/** · try it live: [@nimaaaai_bot](https://t.me/nimaaaai_bot)
+
+## Contributing
+
+Issues and small pull requests are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
