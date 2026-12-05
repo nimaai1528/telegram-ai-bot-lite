@@ -1,0 +1,13 @@
+{
+  "name": "telegram-ai-bot-lite",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Free, minimal AI chatbot for Telegram: Gemini free tier + Groq fallback, on Netlify Functions. Zero dependencies.",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "check": "node --check netlify/functions/bot/index.mjs",
+    "test": "node test/mock.test.mjs"
+  }
+}
